@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Jamar">
+  <defs>
+    <linearGradient id="jm" x1="18" y1="9" x2="33" y2="37" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd166"/><stop offset=".42" stop-color="#ffa03a"/><stop offset="1" stop-color="#e0402a"/>
+    </linearGradient>
+    <radialGradient id="jt" cx="24" cy="52" r="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3d2317"/><stop offset=".5" stop-color="#1e1411"/><stop offset="1" stop-color="#120c09"/>
+    </radialGradient>
+  </defs>
+  <rect width="48" height="48" rx="13" fill="url(#jt)"/>
+  <rect x=".7" y=".7" width="46.6" height="46.6" rx="12.5" fill="none" stroke="#ffbd3d" stroke-opacity=".18" stroke-width="1.2"/>
+  <path d="M30.5 11.5 L30.5 26.2 C30.5 31.6 25.6 34.8 20.9 33.2 C17.5 32.1 16 29 17.3 26.1"
+        fill="none" stroke="url(#jm)" stroke-width="6.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="14.4" cy="20.8" r="2.2" fill="#ffc861"/>
+  <circle cx="11.5" cy="16.4" r="1.15" fill="#ff9a3c" opacity=".85"/>
+</svg>

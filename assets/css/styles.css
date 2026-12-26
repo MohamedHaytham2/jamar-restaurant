@@ -41,8 +41,8 @@ p{margin:0}
 .nav{position:sticky;top:0;z-index:50;background:rgba(20,13,10,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav-inner{display:flex;align-items:center;gap:clamp(10px,2vw,26px);min-height:70px}
 .brand{display:inline-flex;align-items:center;gap:10px;flex:none}
-.brand-tile{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--grad);color:#1a0f08;box-shadow:0 8px 20px -10px rgba(255,138,61,.9)}
-.brand-tile svg{width:23px;height:23px}
+.brand-tile{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none;box-shadow:0 10px 24px -14px rgba(255,138,61,.9)}
+.brand-tile svg{width:40px;height:40px;display:block;border-radius:12px}
 .brand-text strong{display:block;font-family:var(--display);font-size:1.02rem;letter-spacing:.16em;line-height:1.1}
 .brand-text small{display:block;font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-top:2px}
 .nav-links{display:none;gap:2px;margin-inline-start:auto}
