@@ -1,0 +1,5 @@
+shots/
+fetch*.py
+shot.mjs
+image-credits.json
+node_modules/

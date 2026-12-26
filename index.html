@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jamar — Fire Kitchen &amp; Grill</title>
+<meta name="description" content="Jamar is a fire kitchen and grill in Mansoura: wood-fired pizza, smashed burgers, charcoal shawarma, crepes and fresh juices. Order delivery or reserve a table.">
+<meta name="theme-color" content="#140d0a">
+<meta property="og:title" content="Jamar — Fire Kitchen & Grill">
+<meta property="og:description" content="Wood-fired pizza, smashed burgers, charcoal shawarma and fresh juices. Order delivery or reserve a table.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23140d0a'/%3E%3Cpath d='M16 6c3 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 3-7 1 2 2 2 2 4 1-2 1-4 1-8Z' fill='%23ffbd3d'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#menu">Skip to the menu</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Jamar home">
+      <span class="brand-tile" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5c2.6 3.4 5.2 5.2 5.2 9.4a5.2 5.2 0 1 1-10.4 0c0-2.6 1.6-3.5 2.6-6 .9 1.7 1.7 1.9 1.7 3.5.9-1.7.9-3.4.9-6.9Z" fill="currentColor"/><path d="M12 18.6c1.5 0 2.6-1 2.6-2.4 0-1.2-.9-1.9-1.5-3-.6 1.1-3.7 1.8-3.7 3.2 0 1.4 1.1 2.2 2.6 2.2Z" fill="#140d0a" opacity=".55"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>JAMAR</strong>
+        <small>Fire kitchen &amp; grill</small>
+      </span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#top" class="is-active">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#place">Our place</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#order">Book &amp; order</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="pill pill-ghost" id="cartBtn" type="button" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h2l2.2 9.2a2 2 0 0 0 2 1.6h6.9a2 2 0 0 0 1.9-1.4L20.5 8H7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10.5" cy="19" r="1.4" fill="currentColor"/><circle cx="17.5" cy="19" r="1.4" fill="currentColor"/></svg>
+        <span>Cart</span><span class="count" id="cartCount">0</span>
+      </button>
+      <a class="pill pill-solid" href="#order">Book a table</a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <span class="chip"><i class="dot" aria-hidden="true"></i> Open daily · 11 AM – 2 AM · hot &amp; fresh</span>
+        <h1>Food straight from the <em>fire</em>, to your table.</h1>
+        <p class="lead">Wood-fired pizza, smashed burgers, charcoal shawarma and fresh juices — cooked to order, wrapped hot, and at your door in about half an hour.</p>
+        <div class="hero-cta">
+          <a class="btn btn-solid" href="#menu">Explore the menu
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6.5 18.5 12 13 17.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#order">Order delivery</a>
+        </div>
+        <ul class="stats">
+          <li><strong>12</strong><span>Dishes on the menu</span></li>
+          <li><strong>100%</strong><span>Fresh, made daily</span></li>
+          <li><strong>30 min</strong><span>Delivery, hot</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal">
+        <figure class="showcase" id="showcase">
+          <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+          <div class="showcase-media">
+            <img id="slideImg" src="assets/img/hero-pizza.jpg" alt="A wood-fired pizza fresh out of the oven" width="1400" height="963" fetchpriority="high">
+            <span class="showcase-badge" id="slideBadge">Chef's special #1</span>
+          </div>
+          <figcaption class="showcase-cap">
+            <div class="showcase-cap-text">
+              <h3 id="slideTitle">Signature wood-fired pizza</h3>
+              <p id="slideDesc">48-hour dough, crushed tomato and mozzarella, blistered in a 400°C oven.</p>
+            </div>
+            <div class="showcase-ctrl">
+              <button type="button" class="round" id="slidePrev" aria-label="Previous slide">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6 8 12l6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button type="button" class="round" id="slideNext" aria-label="Next slide">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="At a glance">
+    <div class="wrap strip-grid">
+      <div class="strip-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        <div><b>12 El Gomhoria St, Mansoura</b><span>Dakahlia, Egypt</span></div>
+      </div>
+      <div class="strip-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <div><b>Daily 11 AM – 2 AM</b><span>Kitchen closes 1:30 AM</span></div>
+      </div>
+      <div class="strip-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        <div><b>0100 000 0000</b><span>Delivery &amp; reservations</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">The menu</span>
+          <h2>Pick your fire.</h2>
+        </div>
+        <p>Everything is cooked when you order it — nothing sits under a lamp. Prices in Egyptian pounds.</p>
+      </div>
+
+      <div class="pills reveal" id="pills" role="tablist" aria-label="Menu categories"></div>
+      <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="place" id="place">
+    <div class="wrap place-grid">
+      <div class="gallery reveal" id="gallery">
+        <figure class="gal-main">
+          <img src="assets/img/gal-interior.jpg" alt="The Jamar dining room with warm pendant lights" width="900" height="900" loading="lazy">
+          <figcaption>Our dining room</figcaption>
+        </figure>
+        <figure class="gal-sm">
+          <img src="assets/img/gal-oven.jpg" alt="A pizza going into the wood-fired oven" width="900" height="900" loading="lazy">
+          <figcaption>The oven</figcaption>
+        </figure>
+        <figure class="gal-sm">
+          <img src="assets/img/gal-chef.jpg" alt="A cook working over open flame" width="900" height="900" loading="lazy">
+          <figcaption>On the grill</figcaption>
+        </figure>
+        <figure class="gal-sm">
+          <img src="assets/img/gal-table.jpg" alt="A table set with food" width="900" height="900" loading="lazy">
+          <figcaption>Family tables</figcaption>
+        </figure>
+        <figure class="gal-sm">
+          <img src="assets/img/gal-juices.jpg" alt="Fresh juice glasses" width="900" height="900" loading="lazy">
+          <figcaption>Fresh bar</figcaption>
+        </figure>
+      </div>
+
+      <div class="features reveal">
+        <span class="eyebrow">Our place</span>
+        <h2>Built around an open flame.</h2>
+        <ul class="feat-list">
+          <li>
+            <span class="feat-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3c2.4 3 4.6 4.6 4.6 8.2a4.6 4.6 0 0 1-9.2 0c0-2.3 1.4-3.1 2.3-5.3.8 1.5 1.5 1.7 1.5 3.1.8-1.5.8-3 .8-6Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span>
+            <div><b>Wood-fired oven</b><span>Dough proved 48 hours, baked at 400°C for 90 seconds.</span></div>
+          </li>
+          <li>
+            <span class="feat-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 9h16M6 9c0 6 1 11 6 11s6-5 6-11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M9 5.5c0-1 1-1.4 1-2.5M13 5.5c0-1 1-1.4 1-2.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <div><b>Charcoal shawarma</b><span>Stacked fresh each morning, carved to order.</span></div>
+          </li>
+          <li>
+            <span class="feat-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.5 20v-5.5h5V20" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <div><b>Family booths &amp; a quiet upstairs room</b><span>Seats 2 to 12, bookable from the form below.</span></div>
+          </li>
+          <li>
+            <span class="feat-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5V12l3.5 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <div><b>Open late, every night</b><span>Last order 1:30 AM — delivery until 2 AM.</span></div>
+          </li>
+          <li>
+            <span class="feat-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3.5 13.5h17M6 13.5V18a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M5.5 10.5 7 5.5h10l1.5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span>
+            <div><b>Delivery in about 30 minutes</b><span>Within Mansoura city. Free over EGP 250.</span></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <div class="wrap">
+      <div class="order-head reveal">
+        <span class="eyebrow">Order &amp; reserve</span>
+        <h2>Order delivery &amp; reserve a table.</h2>
+        <p>Two minutes now, no phone call. Your cart is carried into the delivery form automatically.</p>
+      </div>
+
+      <div class="order-grid">
+        <form class="panel panel-red reveal" id="orderForm" novalidate>
+          <div class="panel-head">
+            <span class="panel-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="7" cy="18" r="1.6" fill="currentColor"/><circle cx="17.5" cy="18" r="1.6" fill="currentColor"/></svg>
+            </span>
+            <div><h3>Express home delivery</h3><span>30 minutes, hot and sealed</span></div>
+          </div>
+
+          <div class="cart-preview" id="cartPreview" aria-live="polite">
+            <p class="muted">Your cart is empty — add something from the menu.</p>
+          </div>
+
+          <div class="field-row">
+            <label>Full name<input name="name" type="text" autocomplete="name" placeholder="Your name" required></label>
+            <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="01X XXXX XXXX" required></label>
+          </div>
+          <label>Delivery address<input name="address" type="text" autocomplete="street-address" placeholder="Street, building, floor" required></label>
+          <label>Notes for the kitchen<textarea name="notes" rows="2" placeholder="No onion, extra garlic sauce…"></textarea></label>
+          <button class="btn btn-solid btn-block" type="submit">Place demo order</button>
+          <p class="form-note" data-note hidden></p>
+        </form>
+
+        <form class="panel panel-gold reveal" id="bookForm" novalidate>
+          <div class="panel-head">
+            <span class="panel-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.5 20v-6h5v6M4 20h16" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+            </span>
+            <div><h3>Reserve your table</h3><span>Daily 11 AM – 2 AM</span></div>
+          </div>
+
+          <div class="field-row">
+            <label>Full name<input name="name" type="text" autocomplete="name" placeholder="Your name" required></label>
+            <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="01X XXXX XXXX" required></label>
+          </div>
+          <div class="field-row">
+            <label>Guests
+              <select name="guests">
+                <option>2 guests</option>
+                <option>3 guests</option>
+                <option selected>4 guests</option>
+                <option>6 guests</option>
+                <option>8 guests</option>
+                <option>12 guests</option>
+              </select>
+            </label>
+            <label>Date<input name="date" type="date" required></label>
+          </div>
+          <div class="field-row">
+            <label>Time
+              <select name="time">
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>4:00 PM</option>
+                <option>6:00 PM</option>
+                <option selected>8:00 PM</option>
+                <option>9:30 PM</option>
+                <option>11:00 PM</option>
+              </select>
+            </label>
+            <label>Seating
+              <select name="seating">
+                <option>Indoor</option>
+                <option>Upstairs room</option>
+                <option>Terrace</option>
+              </select>
+            </label>
+          </div>
+          <button class="btn btn-solid btn-block" type="submit">Reserve a demo table</button>
+          <p class="form-note" data-note hidden></p>
+        </form>
+      </div>
+
+      <p class="demo-note">This is a demo site: the two forms are not connected to a kitchen or a booking system, and nothing is sent anywhere. Call 0100 000 0000 to order for real.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="#top" aria-label="Jamar home">
+        <span class="brand-tile" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5c2.6 3.4 5.2 5.2 5.2 9.4a5.2 5.2 0 1 1-10.4 0c0-2.6 1.6-3.5 2.6-6 .9 1.7 1.7 1.9 1.7 3.5.9-1.7.9-3.4.9-6.9Z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-text"><strong>JAMAR</strong><small>Fire kitchen &amp; grill</small></span>
+      </a>
+      <p>Wood-fired, charcoal-grilled and wrapped hot. Mansoura, open every day until 2 AM.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div>
+    </div>
+
+    <nav class="foot-col" aria-label="Menu links">
+      <h4>Menu</h4>
+      <a href="#menu">Wood-fired pizza</a>
+      <a href="#menu">Smashed burgers</a>
+      <a href="#menu">Charcoal shawarma</a>
+      <a href="#menu">Crepes</a>
+      <a href="#menu">Fresh juices</a>
+    </nav>
+
+    <div class="foot-col">
+      <h4>Visit</h4>
+      <p>12 El Gomhoria St<br>Mansoura, Dakahlia<br>Egypt</p>
+      <p>Daily 11 AM – 2 AM<br>Last order 1:30 AM</p>
+    </div>
+
+    <div class="foot-col">
+      <h4>Contact</h4>
+      <a href="tel:+201000000000">0100 000 0000</a>
+      <a href="mailto:hello@jamar.example">hello@jamar.example</a>
+      <a href="#order">Book a table</a>
+      <a href="#order">Order delivery</a>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© <span id="year">2026</span> Jamar — Fire Kitchen &amp; Grill. Demo build.</span>
+    <span>Photos are illustrative.</span>
+  </div>
+</footer>
+
+<!-- Item dialog -->
+<dialog class="item-dialog" id="itemDialog" aria-labelledby="itemName">
+  <button class="dialog-close" id="itemClose" type="button" aria-label="Close">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+  </button>
+  <div class="item-media">
+    <img id="itemImg" src="assets/img/pizza-margherita.jpg" alt="" width="1000" height="750">
+    <span class="item-price" id="itemPrice">EGP 140</span>
+  </div>
+  <div class="item-body">
+    <span class="chip chip-sm" id="itemCat">Wood-fired pizza</span>
+    <h3 id="itemName">Margherita</h3>
+    <p id="itemDesc"></p>
+    <h4>What's in it</h4>
+    <ul class="item-specs" id="itemSpecs"></ul>
+    <div class="qty-row">
+      <span>Quantity</span>
+      <div class="stepper">
+        <button type="button" id="qtyMinus" aria-label="Decrease quantity">−</button>
+        <input id="qtyInput" type="number" min="1" max="20" value="1" aria-label="Quantity">
+        <button type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+      </div>
+    </div>
+    <button class="btn btn-solid btn-block" id="addToCart" type="button">Add to cart — <span id="addTotal">EGP 140</span></button>
+    <button class="btn btn-ghost btn-block" id="orderNow" type="button">Order delivery now</button>
+  </div>
+</dialog>
+
+<!-- Cart drawer -->
+<div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+<aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+  <header class="drawer-head">
+    <h3 id="drawerTitle">Your cart</h3>
+    <button class="dialog-close" id="drawerClose" type="button" aria-label="Close cart">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+  <div class="drawer-body" id="cartLines"></div>
+  <footer class="drawer-foot">
+    <div class="totals" id="cartTotals"></div>
+    <button class="btn btn-solid btn-block" id="checkoutBtn" type="button">Continue to delivery</button>
+    <button class="btn btn-ghost btn-block" id="clearCart" type="button">Clear cart</button>
+  </footer>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
