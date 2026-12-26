@@ -1,7 +1,7 @@
 {
   "name": "Jamar — Fire Kitchen & Grill",
   "short_name": "Jamar",
-  "description": "Wood-fired pizza, smashed burgers, charcoal shawarma and fresh juices in Mansoura. Order delivery or reserve a table.",
+  "description": "Wood-fired pizza, smashed burgers, charcoal shawarma and fresh juices. Order delivery or reserve a table.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
