@@ -245,17 +245,30 @@
   const drawer = $("#cartDrawer");
   const backdrop = $("#drawerBackdrop");
 
+  // the cart drawer says aria-modal, so the page behind it must not be reachable
+  const pageBehind = () => document.querySelectorAll("header, main, footer");
+  let drawerToken = 0;
   function openDrawer() {
+    const token = ++drawerToken;
     drawer.hidden = false;
     backdrop.hidden = false;
-    requestAnimationFrame(() => { drawer.classList.add("is-open"); backdrop.classList.add("is-open"); });
     document.body.style.overflow = "hidden";
-    $("#drawerClose").focus({ preventScroll: true });
+    pageBehind().forEach((el) => { el.inert = true; });
+    requestAnimationFrame(() => {
+      if (token !== drawerToken) return; // closed again before the frame landed
+      drawer.classList.add("is-open");
+      backdrop.classList.add("is-open");
+      $("#drawerClose").focus({ preventScroll: true });
+    });
   }
   function closeDrawer() {
+    drawerToken++;
     drawer.classList.remove("is-open");
     backdrop.classList.remove("is-open");
     document.body.style.overflow = "";
+    pageBehind().forEach((el) => { el.inert = false; });
+    const back = $("#cartBtn");
+    if (back) back.focus({ preventScroll: true });
     setTimeout(() => { if (!drawer.classList.contains("is-open")) { drawer.hidden = true; backdrop.hidden = true; } }, 280);
   }
   $("#cartBtn").addEventListener("click", openDrawer);
