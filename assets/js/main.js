@@ -423,6 +423,30 @@
         note.textContent = "Please fill in the highlighted fields first.";
         return;
       }
+
+      // a phone number has to be a phone number, not "abc"
+      const phoneField = form.querySelector('[name="phone"]');
+      const digits = (phoneField.value || "").replace(/[^\d]/g, "");
+      if (digits.length < 10 || digits.length > 15) {
+        phoneField.focus();
+        note.hidden = false;
+        note.textContent = "Please enter a phone number we can call you on, like 01012345678.";
+        return;
+      }
+
+      // a table cannot be booked in the past
+      if (form.id === "bookForm") {
+        const when = form.querySelector('[name="date"]');
+        const today = new Date();
+        today.setHours(0, 0, 0, 0);
+        const picked = new Date(when.value + "T00:00:00");
+        if (!when.value || isNaN(picked) || picked < today) {
+          when.focus();
+          note.hidden = false;
+          note.textContent = "Please pick today or a later date for the table.";
+          return;
+        }
+      }
       const name = form.querySelector('[name="name"]').value.trim().split(" ")[0];
       note.hidden = false;
       if (form.id === "orderForm") {
